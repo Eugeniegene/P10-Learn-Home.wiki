@@ -4,7 +4,7 @@
 
 ## Sommaire : 
 
-- Connexion (_avec option création de compte et modification de mot de passe_)
+- [Page de connexion (_avec option création de compte et modification de mot de passe_)] (https://github.com/Eugeniegene/P10-Learn-Home/wiki/Learn@Home---Page-de-connexion)
 - Dashboard 
 - Messagerie et interface chat 
 - Calendrier 
